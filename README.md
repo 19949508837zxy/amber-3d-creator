@@ -2,7 +2,18 @@
 
 A dark, editorial 3D creator portfolio landing page built with **React 18 + TypeScript + Tailwind CSS + Framer Motion + Lucide React + Vite**. Its signature is a **full-body Q-version 3D "living portrait"** of Amber — custom-generated from the supplied photo and chibi illustration — living inside the hero on a soft-body WebGL sheet.
 
-**Live preview:** <https://xiaobang.ctrip-it.com/site/3772c4b6633f161f57c03b08e5e43def/> — choose “携程员工飞书登录” (or the partner login) and sign in with Feishu when prompted. Site ID for future updates: `3772c4b6633f161f57c03b08e5e43def`. The published build lives in `dist/` (rebuild with `npm run build`, then `cxb site publish dist --site-id 3772c4b6633f161f57c03b08e5e43def`).
+## 预览方式（两种）
+
+| 方式 | 链接 | 是否需要登录 | 说明 |
+| --- | --- | --- | --- |
+| **① GitHub Pages（公开预览，推荐分享）** | <https://19949508837zxy.github.io/amber-3d-creator/> | **不需要**携程员工账号或飞书登录，任何拿到链接的人都能直接打开 | 源码仓库：<https://github.com/19949508837zxy/amber-3d-creator>；`main` 放源码，`gh-pages` 放构建产物 + 本地轮播动画素材 |
+| **② 小帮托管（内网镜像）** | <https://xiaobang.ctrip-it.com/site/3772c4b6633f161f57c03b08e5e43def/> | 需要飞书登录（携程员工 / 伙伴飞书登录） | siteId：`3772c4b6633f161f57c03b08e5e43def` |
+
+**可直接转发的项目介绍：**
+
+> **Amber -- 3D Creator**：暗色编辑感 3D 创作者作品集，包含可交互的全身 Q 版 3D「灵动肖像」（29 张精灵图 + WebGL 软体引擎）、21 个轮播动画、滚动逐字显影、卡片堆叠与项目图集。
+> 公开预览（无需登录）：https://19949508837zxy.github.io/amber-3d-creator/
+> 内网镜像（需飞书登录）：https://xiaobang.ctrip-it.com/site/3772c4b6633f161f57c03b08e5e43def/
 
 ![Desktop hero](docs/preview-desktop.png)
 
@@ -19,15 +30,17 @@ Requires Node 18+ (built and tested on Node 24) and a browser with WebGL. If Web
 
 ## What's on the page
 
-1. **Hero** — four-link navbar, giant gradient `HI, I'M AMBER` heading, full-height centered Q-3D Amber, bottom copy + gradient Contact Me button (with magnetic hover). Full viewport height, `overflow-x: clip`, no horizontal overflow.
-2. **Marquee** — 21 remote motion-study GIFs, 11 + 10 in two tripled rows, 420×270 rounded tiles, moving in opposite directions from page scroll (`(scrollY - sectionTop + innerHeight) * 0.3`, offset −200 px).
-3. **About** — four floating 3D corner objects, gradient `ABOUT ME` heading, character-by-character scroll-reveal paragraph, Contact Me button.
-4. **Services** — white rounded-top section, five numbered services (3D Modeling, Rendering, Motion Design, Branding, Web Design) with staggered reveals.
-5. **Projects** — dark rounded-top section, `PROJECT` heading, three true sticky-stacking cards (`01 Nextlevel Studio`, `02 Aura Brand Identity`, `03 Solaris Digital`) that scale to 0.94 / 0.97 / 1.0 as the next one climbs over them, plus an accessible gallery modal for **Live Project** and a compact footer.
+1. **Hero** — four-link navbar, giant gradient `HI, I'M AMBER` heading (fit-tested against the wider name), full-height centered Q-3D Amber, bottom copy + gradient Contact Me button (with magnetic hover). Full viewport height, `overflow-x: clip`, no horizontal overflow.
+2. **Marquee** — 21 motion tiles, 11 + 10 in two tripled rows (33 + 30 tiles), 420×270 rounded tiles, moving in opposite directions from page scroll (`(scrollY - sectionTop + innerHeight) * 0.3`, offset −200 px). The original motionsites.ai GIFs (174.7 MB) were downloaded once, centre-cropped to 420×270, converted to 10 fps looped animated WebP and uploaded with the site under `public/motion/` (11.67 MB total) — no runtime dependency on CloudFront.
+3. **About** — four floating 3D corner objects, gradient `ABOUT ME` heading, character-by-character scroll-reveal paragraph (199 character spans), Contact Me button.
+4. **Services** — white rounded-top section, five numbered services (3D Modeling, Rendering, Motion Design, Branding, Web Design) with staggered reveals and hover-lifting numbers.
+5. **Projects** — dark rounded-top section, `PROJECT` heading, three true sticky-stacking cards (`01 Nextlevel Studio`, `02 Aura Brand Identity`, `03 Solaris Digital`) that scale to 0.94 / 0.97 / 1.0 as the next one climbs over them, image zoom on hover, plus an accessible gallery modal for **Live Project** and a compact footer.
 
 | Character sheet | Mobile hero | Project stack |
 | --- | --- | --- |
 | ![Character sheet](docs/amber-character-sheet.jpg) | ![Mobile hero](docs/preview-mobile.png) | ![Project stack](docs/preview-projects.png) |
+
+GitHub Pages captures: [hero](docs/github-pages-hero.png) · [about](docs/github-pages-about.png) · [services](docs/github-pages-services.png) · [stacked projects](docs/github-pages-projects.png) · [project modal](docs/github-pages-project-modal.png) · [marquee](docs/github-pages-marquee.png) · [mobile](docs/github-pages-mobile.png) · [motion assets sheet](docs/motion-assets-sheet.jpg) · [full QA report](docs/github-pages-qa-report.json).
 
 ## Meet Mini-Amber
 
@@ -46,10 +59,10 @@ Wake her with a first pointer move, then play:
 | Hover waving hand / suitcase | Wink + wave bounce / big grin |
 | Tap forehead / eyes / nose / mouth | Angry pout / ouch / sneeze act / tongue out |
 | Tap cheek / chin / body / suitcase / waving hand | Puffed-cheek pout / laugh / laugh / trip-and-hop act / wink + wave |
-| Tap hair | Cycles **sakura pink → ocean blue → honey blonde → natural**; colour persists in `localStorage` |
+| Tap hair | Cycles **sakura pink → ocean blue → honey blonde → natural**; colour persists in `localStorage` when available |
 | Grab & pull | Soft-body stretch; `shock → ouch → scared` by pull distance; `dizzy / ouch / shock` on release; 5 pulls in 14 s → angry; 8 → crying |
 | Shake the cursor fast | Hair blows (`wind`); keep it up → `sick` |
-| Hover or focus Contact Me | Heart eyes; leaving gives a grin |
+| Hover or focus Contact Me | Heart eyes + magnetic button pull; leaving gives a grin |
 | Scroll | Brief downward glance (`gaze-down`) when not hovering a face zone |
 | Wait 30–45 s with no input | Idle acts in rotation (yawn, shifty eyes, flirt, hair colours, eye roll, sneeze, doze, cheeky, cross-eyed, starry eyes, shy, dance, cry, trip), interrupted immediately by any input |
 | Keyboard (portrait focused) | `Enter` / `Space` = dance, `H` = cycle hair colour, `Esc` = stop act / clear mood |
@@ -58,21 +71,47 @@ Hard rules kept from the original brief: one complete picture on screen at a tim
 
 The full revised brief (including the rewritten character/section-6 prompt and the corrected sticky-stack structure) lives in [`PROMPT.md`](PROMPT.md).
 
+## Deployment
+
+### 1) GitHub Pages — public, no Ctrip login
+
+- Repository: <https://github.com/19949508837zxy/amber-3d-creator> (public)
+- Site: <https://19949508837zxy.github.io/amber-3d-creator/>
+- GitHub Pages source: branch **`gh-pages`**, folder **`/`** (legacy branch build, HTTPS enforced, `.nojekyll` included).
+- `main` holds the full source; `gh-pages` is an orphan deployment branch rebuilt with only `dist/` contents. No GitHub Actions workflow is required (so no `workflow` token scope is needed).
+- Update deployment after editing:
+
+```bash
+npm run deploy:pages     # builds, touches dist/.nojekyll, force-pushes dist/ to gh-pages
+```
+
+The script (`scripts/deploy-pages.sh`) uses the `origin` remote and configured git credentials (`gh auth login` + `gh auth setup-git`). Wait roughly 30–60 s for the Pages build to finish, then refresh the GitHub Pages URL.
+
+### 2) Xiaobang hosting — Feishu login mirror
+
+```bash
+npm run build
+cxb site publish dist --site-id 3772c4b6633f161f57c03b08e5e43def --title "Amber -- 3D Creator"
+```
+
 ## Project structure
 
 ```text
 .
 ├── index.html                     # title "Amber -- 3D Creator", Kanit font link + preconnect, favicon
 ├── PROMPT.md                      # revised build prompt for the full-body Q-3D character & page
+├── scripts/deploy-pages.sh        # build + force-push dist/ to the gh-pages branch
 ├── public/
+│   ├── motion/motion-01..21.webp  # 21 self-hosted marquee tiles (420×270, 10 fps; 20 animated + 1 static)
 │   ├── media/                     # locally cached About decorations + 9 project images
+│   ├── .nojekyll                  # keeps GitHub Pages from running Jekyll
 │   └── favicon.svg
 ├── images/                        # original 1024×1536 PNG character sources
-│   └── webp/                      # optimised 1024×1536 WebP sprites used to build minaSprites.ts
-├── docs/                          # preview screenshots + character sheet
+│   └── webp/                      # optimised WebP sprites used to build minaSprites.ts
+├── docs/                          # preview screenshots, character sheet, GitHub Pages QA report
 └── src/
     ├── assets/fonts/              # Kanit latin woff2 300–900 (inlined by Vite; Google Fonts link kept)
-    ├── data/content.ts            # nav, GIF URLs, About copy, services, projects, contact
+    ├── data/content.ts            # nav, local motion paths, About copy, services, projects, contact
     ├── data/minaSprites.ts        # AUTO-GENERATED: 29 sprite data URLs (≈4.5 MB)
     ├── lib/minaEngine.ts          # WebGL soft-body portrait engine (input, zones, acts, physics)
     └── components/
@@ -86,18 +125,29 @@ The full revised brief (including the rewritten character/section-6 prompt and t
 
 ## Verification
 
-Verified in headless Chrome (Playwright Core) against the production build at `1440×900`, `1920×1080`, `1280×720`, `1024×768`, `768×1024`, `390×844` and `360×740`; dev mode was also checked under StrictMode. Checks included:
+### Local + Xiaobang production build
 
-- zero TypeScript errors and a clean `npm run build`; no page errors or horizontal overflow at any tested viewport;
-- hero wake history `closed → half → rest → gaze-*`, blink cycles, scroll `gaze-down`, hover/tap zone maps, hair cycle + persistence, strong pull `scared → dizzy`, 5-pull `angry`, 8-pull `cry`, Contact `hearts → grin`, keyboard `H` / `Enter`;
-- idle act started at ~30.8 s on a quiet page and was interrupted immediately by a pointer move;
-- marquee row transforms exactly matched `offset − 200` and `−(offset − 200)` at three scroll positions;
-- project cards measured at `128, 156, 184 px` top offsets with scales `0.94, 0.97, 1.0` when fully stacked (desktop) and `96, 124, 152 px` on mobile; modal opens, focuses the close button, locks body scroll, and closes on `Escape`.
+Verified in headless Chrome (Playwright Core) at `1440×900`, `1920×1080`, `1280×720`, `1024×768`, `768×1024`, `390×844`, `360×740`, in production preview, dev mode under StrictMode, and under a simulated `/site/<id>/` sandboxed iframe with **no CORS headers**. Covered: zero TypeScript errors; hero wake/blink/gaze/hover/tap/hair/pull/contact/scroll; idle act at ~30.8 s; sticky stack scales; modal; responsive overflow; CORS-free classic bundle.
+
+### GitHub Pages live (`https://19949508837zxy.github.io/amber-3d-creator/`)
+
+Full Playwright run against the public GitHub Pages URL — all flags passed; raw data in [`docs/github-pages-qa-report.json`](docs/github-pages-qa-report.json):
+
+- **Resources / script order / console:** classic `defer` script `./assets/app-BECJXGoe.js` (0 module scripts, no `crossorigin` CSS), JS-injected styles, 0 failed non-motion requests, 0 4xx, 0 page errors, 0 console errors. Kanit 300/400/500/900 loaded; title `Amber -- 3D Creator`; `HI, I'M AMBER` spans 37–1403 px within 1440 px.
+- **Entrance + CSS animations:** nav, H1, lead copy, Contact button and portrait all settle at opacity 1 / transform `none`; running CSS animations include `aura-pulse` ×1, `sparkle-float` ×3, `dot-pulse` ×1 and `marquee-shimmer` on lazy tiles.
+- **WebGL living portrait:** engine ready; wake history `half → rest → gaze-left`; hover eye/nose/mouth/hand/suitcase → `wink / cross / kiss / wink / grin`; hair tap cycle `pink → blue → blonde → natural`; tap forehead → `angry`; strong pull `scared → dizzy`; cursor lean, soft-body ripples and blink loop active.
+- **Contact + magnet:** hover corner/centre → `hearts`, magnet transform `matrix(1, 0, 0, 1, -19.08, -3.5)` with `transform 0.3s ease-out`; leaving → `grin`; scroll → `gaze-down`.
+- **About scroll animations:** four 3D decorations reveal to opacity 1 / transform `none`, images loaded; 199 character spans move from first `1.0` / last `0.2` at entry to all `1.0` when scrolled through.
+- **Services:** all 5 staggered items reveal to opacity 1 / transform `none`; hovering the first row lifts its number by `translateY(-6px)`.
+- **Projects:** stack tops measured `127 / 155 / 183 px` with scales `0.94 / 0.97 / 1.0`; mid-scroll climbs `0.967 / 1 / 1`, pinned `0.94 / 0.999 / 1`; image hover scales to `1.04`; modal opens `Solaris Digital` (3 images loaded, focus on close, body scroll locked) and closes with `Escape` restoring scroll.
+- **Mobile `390×844`:** heading spans 28–362 px, no horizontal overflow (`docW = 390`), engine ready, touch-tap hair cycles `pink → natural`.
+- **Marquee + animation assets:** 2 rows, 33 + 30 tiles, 420×270, 12 px gaps, 160/40 px padding; 21 unique local WebP sources, all `loading="lazy"`; first lazy viewport loads 8 tiles in ~0.3 s while the rest keep the shimmer, and after forcing all clones eager **63/63 tiles load, 21/21 unique motion requests return 200, zero failures**. Row transforms match `offset − 200` / `−(offset − 200)` at three scroll positions. Two section screenshots 850 ms apart differ on **16.3% of pixels overall (21.6% inside the tile region)**, confirming the tiles are actively animating on `github.io`. 20 of the 21 tiles are multi-frame animated WebP; `motion-09` is a single-frame static source.
 
 ## Notes and known constraints
 
 - **Contact email is a placeholder:** `hello@amber.studio` in `src/data/content.ts`. Replace it with Amber's real address before publishing. Contact buttons and nav "Contact" use `mailto:`.
 - **Project "Live Project" buttons** open a local gallery modal (the brief supplied no external project URLs).
-- **Marquee GIFs are heavy:** the 21 upstream files total ~174 MB and are used from the exact URLs in the brief with `loading="lazy"`. In a slow or throttled network the later tiles will show the dark shimmer placeholder for a while; caching/compressing them on your own CDN would be the next performance win. Their layout and scroll math were fully verified; a full 63-tile load was not completed in the headless test window (8 lazy tiles loaded in ~52 s on the test network).
+- **Motion assets:** all 21 original GIFs were localised and compressed from 174.7 MB to 11.67 MB of 420×270 animated WebP, centre-cropped with `ImageOps.fit` to the 14:9 tile aspect and converted at 10 fps / quality 50. They now load from the same origin as the site, so the marquee does not depend on CloudFront or CORS.
+- **Hosting compatibility (important):** sandboxed static hosting (Xiaobang, and opaque-origin previews in general) may serve assets without `Access-Control-Allow-Origin`. Vite's default `type="module" crossorigin` script and `crossorigin` stylesheet are CORS-mode requests and fail there with a black screen. This repo therefore builds a **single classic IIFE bundle** (`assets/app-[hash].js`, `defer`, no `crossorigin`; see `vite.config.ts` → `classicScriptTags()`), Vite injects CSS from JS and inlines the Kanit woff2 fonts, and the 29 sprites are embedded data URLs. GitHub Pages serves the same bundle with no special configuration.
+- In the Xiaobang sandbox `localStorage` is unavailable, so hair colour still changes but only persists in normal browsers / GitHub Pages. `localStorage` persistence was verified locally and in the GitHub Pages build.
 - The original 59 head-picture IDs belong to a different character and were intentionally not used. All character assets in this repo are newly generated for the full-body chibi brief.
-- **Hosting compatibility (important):** Xiaobang static hosting serves pages in a sandboxed iframe with an opaque origin and **no `Access-Control-Allow-Origin` headers**. Vite's default `type="module" crossorigin` script and `crossorigin` stylesheet are CORS-mode requests and fail there with a black screen. This repo therefore builds a **single classic IIFE bundle** (`assets/app-[hash].js`, `defer`, no `crossorigin`; see `vite.config.ts` → `classicScriptTags()`), which Vite also turns into JS-injected CSS with inlined data-URL Kanit fonts, and the 29 sprites are embedded data URLs. Result: no module, stylesheet, font, or texture request depends on host CORS. Local testing under `/site/test123/` in a sandboxed iframe **without any CORS headers** passed (React mounted, WebGL engine ready, hover wink, hair tap, decorations loaded, zero failures); the live hosted page was verified in the built-in browser after publishing. In the sandbox `localStorage` is unavailable, so hair colour still changes but only persists outside the sandbox.

@@ -1,0 +1,527 @@
+{
+  "url": "https://19949508837zxy.github.io/amber-3d-creator/",
+  "startedAt": "2026-12-25T10:02:35.931Z",
+  "checks": {
+    "basic": {
+      "title": "Amber -- 3D Creator",
+      "h1": "Hi, i'm amber",
+      "h1Font": "Kanit, sans-serif",
+      "h1Fit": {
+        "left": 37,
+        "right": 1403,
+        "vw": 1440,
+        "fits": true
+      },
+      "h1Bg": "linear-gradient(rgb(100, 105, 115), rgb(187, 204, 215))",
+      "meta": "Amber — 3D creator with an interactive Q-version living portrait.",
+      "bodyBg": "rgb(12, 12, 12)",
+      "htmlBg": "rgb(12, 12, 12)",
+      "fontsLoaded": [
+        "300",
+        "400",
+        "500",
+        "900"
+      ],
+      "font900": false,
+      "scripts": [
+        {
+          "src": "./assets/app-BECJXGoe.js",
+          "type": "",
+          "defer": true
+        }
+      ],
+      "moduleScripts": 0,
+      "styleSheets": 3,
+      "sections": [
+        "top",
+        "Motion studies",
+        "about",
+        "services",
+        "projects"
+      ],
+      "fadeIn": {
+        "nav": {
+          "opacity": "1",
+          "transform": "none"
+        },
+        "h1": {
+          "opacity": "1",
+          "transform": "none"
+        },
+        "lead": {
+          "opacity": "1",
+          "transform": "none"
+        },
+        "contact": {
+          "opacity": "1",
+          "transform": "none"
+        },
+        "portrait": {
+          "opacity": "1",
+          "transform": "none"
+        }
+      },
+      "cssAnimations": {
+        "aura-pulse": 1,
+        "sparkle-float": 3,
+        "dot-pulse": 1,
+        "marquee-shimmer": 57
+      },
+      "pseudo": {
+        "aura": "aura-pulse",
+        "sparkle": "sparkle-float",
+        "pillDot": "dot-pulse",
+        "marqueeTile": "none"
+      },
+      "pillVisible": "flex",
+      "smoothScroll": "smooth",
+      "docW": 1440,
+      "winW": 1440,
+      "entranceOk": true,
+      "cssAnimationOk": true
+    },
+    "engine": {
+      "ready": "true",
+      "face": "closed",
+      "hair": "natural",
+      "engine": true,
+      "canvas": {
+        "w": 826,
+        "h": 1239
+      },
+      "rect": {
+        "x": 477,
+        "y": 99,
+        "w": 486,
+        "h": 729
+      },
+      "label": "Amber, a full-body chibi 3D character with a shoulder-length",
+      "wakeHistory": [
+        "half",
+        "rest",
+        "gaze-left"
+      ],
+      "wakeOk": true,
+      "hover": {
+        "eye": {
+          "got": "wink",
+          "expect": "wink"
+        },
+        "nose": {
+          "got": "cross",
+          "expect": "cross"
+        },
+        "mouth": {
+          "got": "kiss",
+          "expect": "kiss"
+        },
+        "hand": {
+          "got": "wink",
+          "expect": "wink"
+        },
+        "suitcase": {
+          "got": "grin",
+          "expect": "grin"
+        }
+      },
+      "hoverOk": true,
+      "hairCycle": [
+        {
+          "hair": "pink",
+          "face": "hair-pink"
+        },
+        {
+          "hair": "blue",
+          "face": "hair-blue"
+        },
+        {
+          "hair": "blonde",
+          "face": "hair-blonde"
+        },
+        {
+          "hair": "natural",
+          "face": "gaze-up"
+        }
+      ],
+      "hairOk": true,
+      "tapForehead": "angry",
+      "tapOk": true,
+      "pull": {
+        "held": "scared",
+        "released": "dizzy",
+        "ok": true
+      },
+      "contact": {
+        "corner": {
+          "face": "hearts",
+          "magnetTransform": "matrix(1, 0, 0, 1, -19.082, -3.5)",
+          "magnetTransition": "transform 0.3s ease-out"
+        },
+        "hover": {
+          "face": "hearts",
+          "magnetTransform": "matrix(1, 0, 0, 1, -19.082, -3.5)",
+          "magnetTransition": "transform 0.3s ease-out",
+          "cornerFace": "hearts"
+        },
+        "leave": "grin",
+        "history": [
+          "gaze-downright",
+          "hearts",
+          "grin"
+        ],
+        "ok": true
+      },
+      "scrollGaze": "gaze-down",
+      "scrollOk": true,
+      "heroFaceForShot": "gaze-left"
+    },
+    "heroConsole": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "badResponses": [],
+      "failed": [],
+      "blockedGifConsoleCount": 0
+    },
+    "about": {
+      "early": {
+        "decor": [
+          {
+            "opacity": "1",
+            "transform": "none",
+            "w": 210,
+            "imgLoaded": true
+          },
+          {
+            "opacity": "1",
+            "transform": "none",
+            "w": 180,
+            "imgLoaded": true
+          },
+          {
+            "opacity": "1",
+            "transform": "none",
+            "w": 210,
+            "imgLoaded": true
+          },
+          {
+            "opacity": "1",
+            "transform": "none",
+            "w": 220,
+            "imgLoaded": true
+          }
+        ],
+        "charCount": 199,
+        "first": 1,
+        "s40": 0.2,
+        "mid": 0.2,
+        "last": 0.2,
+        "min": 0.2,
+        "max": 1
+      },
+      "late": {
+        "last": 1,
+        "min": 1,
+        "max": 1,
+        "p": {
+          "top": -103,
+          "h": 175
+        },
+        "btnTop": 169
+      },
+      "ok": true
+    },
+    "services": {
+      "items": [
+        {
+          "opacity": "1",
+          "transform": "none",
+          "bg": "rgba(0, 0, 0, 0)",
+          "numTransform": "none"
+        },
+        {
+          "opacity": "1",
+          "transform": "none",
+          "bg": "rgba(0, 0, 0, 0)",
+          "numTransform": "none"
+        },
+        {
+          "opacity": "1",
+          "transform": "none",
+          "bg": "rgba(0, 0, 0, 0)",
+          "numTransform": "none"
+        },
+        {
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 30)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "numTransform": "none"
+        },
+        {
+          "opacity": "0",
+          "transform": "matrix(1, 0, 0, 1, 0, 30)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "numTransform": "none"
+        }
+      ],
+      "allItems": [
+        {
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "allRevealed": true,
+      "numBefore": "none",
+      "numHover": "matrix(1, 0, 0, 1, 0, -6)",
+      "hoverOk": true
+    },
+    "projects": {
+      "pMetrics": {
+        "stackTop": 4489,
+        "H": 765,
+        "cards": [
+          {
+            "cardH": 600,
+            "top": 4657
+          },
+          {
+            "cardH": 600,
+            "top": 5450
+          },
+          {
+            "cardH": 600,
+            "top": 6243
+          }
+        ]
+      },
+      "climb": [
+        {
+          "top": 128,
+          "bottom": 708,
+          "scale": 0.967,
+          "opacity": "1"
+        },
+        {
+          "top": 499,
+          "bottom": 1099,
+          "scale": 1,
+          "opacity": "1"
+        },
+        {
+          "top": 1332,
+          "bottom": 1932,
+          "scale": 1,
+          "opacity": "0"
+        }
+      ],
+      "pinned": [
+        {
+          "top": 128,
+          "bottom": 692,
+          "scale": 0.94,
+          "opacity": "1"
+        },
+        {
+          "top": 156,
+          "bottom": 755,
+          "scale": 0.998,
+          "opacity": "1"
+        },
+        {
+          "top": 950,
+          "bottom": 1550,
+          "scale": 1,
+          "opacity": "0"
+        }
+      ],
+      "stacked": [
+        {
+          "top": 127,
+          "bottom": 691,
+          "scale": 0.94,
+          "opacity": "1"
+        },
+        {
+          "top": 155,
+          "bottom": 737,
+          "scale": 0.97,
+          "opacity": "1"
+        },
+        {
+          "top": 183,
+          "bottom": 783,
+          "scale": 1,
+          "opacity": "1"
+        }
+      ],
+      "stackOk": true,
+      "imgHover": {
+        "transform": "matrix(1.04, 0, 0, 1.04, 0, 0)",
+        "transition": "0.9s",
+        "loaded": true
+      },
+      "hoverScale": 1.04,
+      "imgHoverOk": true,
+      "modalOpen": {
+        "title": "Solaris Digital",
+        "w": 1024,
+        "h": 810,
+        "bodyOverflow": "hidden",
+        "imgsLoaded": [
+          true,
+          true,
+          true
+        ],
+        "active": "Close project gallery"
+      },
+      "modalClosed": {
+        "closed": true,
+        "bodyOverflow": ""
+      },
+      "modalOk": true,
+      "note": "pinned card0 scale check expects 0.94 at 1.05H"
+    },
+    "overflowDesktop": {
+      "docW": 1440,
+      "winW": 1440
+    },
+    "mobile": {
+      "title": "Amber -- 3D Creator",
+      "h1": "Hi, i'm amber",
+      "h1Fit": {
+        "left": 28,
+        "right": 362,
+        "vw": 390
+      },
+      "docW": 390,
+      "winW": 390,
+      "ready": "true",
+      "rect": {
+        "x": 27.3046875,
+        "y": 170.4609375,
+        "w": 335.390625,
+        "h": 503.078125
+      },
+      "hintDisplay": "flex",
+      "errors": [],
+      "tapHair": {
+        "hair": "pink",
+        "face": "hair-pink"
+      },
+      "hairBack": "natural",
+      "ok": true
+    },
+    "marquee": {
+      "info": {
+        "top": 900,
+        "rowCount": 2,
+        "tileCount": 63,
+        "row1Count": 33,
+        "row2Count": 30,
+        "tileSize": {
+          "w": 420,
+          "h": 270
+        },
+        "gap": 12,
+        "paddingTop": "160px",
+        "paddingBottom": "40px",
+        "bg": "rgb(12, 12, 12)",
+        "uniqueSources": 21,
+        "allLocalWebp": true,
+        "loadingAttrs": [
+          "lazy"
+        ]
+      },
+      "lazyLoaded": 8,
+      "lazyWaitSeconds": 0.3,
+      "lazyState": {
+        "sampleLoaded": [
+          {
+            "src": "motion-01.webp",
+            "w": 420,
+            "h": 270,
+            "anim": "none"
+          },
+          {
+            "src": "motion-02.webp",
+            "w": 420,
+            "h": 270,
+            "anim": "none"
+          },
+          {
+            "src": "motion-03.webp",
+            "w": 420,
+            "h": 270,
+            "anim": "none"
+          }
+        ],
+        "unloadedExists": true,
+        "unloadedAnim": "marquee-shimmer"
+      },
+      "allLoadedTiles": 63,
+      "eagerState": {
+        "loadedTiles": 63,
+        "unique": 21,
+        "uniqueDims": {
+          "w": 420,
+          "h": 270
+        },
+        "allLoadedAnimNone": true,
+        "allIsLoadedClass": true
+      },
+      "uniqueMotionRequests": 21,
+      "motionFailed": [],
+      "rowsCheck": [
+        {
+          "y": 600,
+          "top": 900,
+          "t1": -20,
+          "t2": 20,
+          "willChange": "transform",
+          "expected1": -20,
+          "expected2": 20,
+          "match": true
+        },
+        {
+          "y": 760,
+          "top": 900,
+          "t1": 28,
+          "t2": -28,
+          "willChange": "transform",
+          "expected1": 28,
+          "expected2": -28,
+          "match": true
+        },
+        {
+          "y": 940,
+          "top": 900,
+          "t1": 82,
+          "t2": -82,
+          "willChange": "transform",
+          "expected1": 82,
+          "expected2": -82,
+          "match": true
+        }
+      ],
+      "transformsOk": true,
+      "infoOk": true,
+      "motionOk": true
+    }
+  },
+  "finishedAt": "2026-12-25T10:04:11.752Z"
+}

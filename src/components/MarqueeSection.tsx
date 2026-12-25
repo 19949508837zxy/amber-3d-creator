@@ -1,8 +1,8 @@
 import { useLayoutEffect, useRef } from 'react';
-import { MARQUEE_GIFS } from '../data/content';
+import { MARQUEE_MOTIONS } from '../data/content';
 
-const ROW_ONE = MARQUEE_GIFS.slice(0, 11);
-const ROW_TWO = MARQUEE_GIFS.slice(11);
+const ROW_ONE = MARQUEE_MOTIONS.slice(0, 11);
+const ROW_TWO = MARQUEE_MOTIONS.slice(11);
 
 const ROW_ONE_TRIPLED = [...ROW_ONE, ...ROW_ONE, ...ROW_ONE];
 const ROW_TWO_TRIPLED = [...ROW_TWO, ...ROW_TWO, ...ROW_TWO];
